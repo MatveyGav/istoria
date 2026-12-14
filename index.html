@@ -15,7 +15,7 @@
   <div id="content">Загрузка...</div>
   <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
   <script>
-    fetch('Russia_history_formatted.md')
+    fetch('Russia_history.md')
       .then(r => r.text())
       .then(text => {
         document.getElementById('content').innerHTML = marked.parse(text);
